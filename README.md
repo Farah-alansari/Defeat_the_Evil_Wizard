@@ -1,4 +1,4 @@
-# Defaetthe Wizard
+# Defaet the Wizard
 
 # Overview
 
